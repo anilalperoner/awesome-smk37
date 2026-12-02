@@ -1,0 +1,28 @@
+name: Add or fix an entry
+description: A firmware, tool or document for the SMK-37 that is missing, moved or wrong
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name and link to its source
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Author (and who ported it, if a port)
+  - type: checkboxes
+    id: models
+    attributes:
+      label: Runs on
+      options:
+        - label: SMK-37 Pro
+        - label: SMK-37 Elite
+        - label: MKE-P37
+        - label: Starrykey 37 Play
+  - type: textarea
+    id: what
+    attributes:
+      label: What it is, in one line (or what is wrong)
+    validations:
+      required: true
