@@ -145,6 +145,8 @@ hiçbir yerde yok.
 
 ## Belgeler ve tersine mühendislik
 
+- [smk37-faq](https://github.com/anilalperoner/smk37-faq): stok klavye için sorular-cevaplar ve sorun giderme: USB,
+  Bluetooth, DAW kurulumu, synth, sequencer, güncellemeler (EN / TR), her cevap kaynağıyla.
 - [smk-37-pro-docs](https://github.com/jonathaslacerda/smk-37-pro-docs): donanım notları, kullanım kılavuzu, DX7
   SysEx bankaları, stok firmware geçmişi.
 - [smk37-firmware-custom-mod](https://github.com/amalahama/smk37-firmware-custom-mod): stok V016 üzerine bir yama

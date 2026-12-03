@@ -145,6 +145,8 @@ pairing exist nowhere else.
 
 ## Documents and reverse engineering
 
+- [smk37-faq](https://github.com/anilalperoner/smk37-faq): questions and answers and troubleshooting for the stock
+  keyboard: USB, Bluetooth, DAW setup, the synth, the sequencer, updates (EN / TR), each answer with its source.
 - [smk-37-pro-docs](https://github.com/jonathaslacerda/smk-37-pro-docs): hardware notes, the user manual, DX7 SysEx
   banks, the stock firmware history.
 - [smk37-firmware-custom-mod](https://github.com/amalahama/smk37-firmware-custom-mod): a patch on the stock V016
