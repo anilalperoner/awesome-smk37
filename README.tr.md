@@ -22,6 +22,7 @@ hiçbir yerde yok.
 - [Kurulum ve geçiş](#kurulum-ve-geçiş)
 - [Yedek ve kurtarma](#yedek-ve-kurtarma)
 - [Kendi firmware'ini yazmak](#kendi-firmwareini-yazmak)
+- [MIDI kontrolcü olarak](#midi-kontrolcü-olarak)
 - [Belgeler ve tersine mühendislik](#belgeler-ve-tersine-mühendislik)
 - [Topluluk](#topluluk)
 
@@ -125,6 +126,8 @@ hiçbir yerde yok.
 - [smk37-porting-guide](https://github.com/anilalperoner/smk37-porting-guide): fm1-base uygulaması portlamak, adım
   adım (EN / TR).
 - [hello-smk37](https://github.com/anilalperoner/hello-smk37): fm1-base üzerinde her kontrolü okuyan bir başlangıç uygulaması.
+- [smk37-dsp-lab](https://github.com/anilalperoner/smk37-dsp-lab): bir sesi önce bilgisayarda dene: YANKI'nin motoru,
+  metin bir partisyondan WAV'a.
 - [fm1-base](https://github.com/charlesvestal/fm1-base) ve [felucca-bsp](https://github.com/hugelton/felucca-bsp):
   yeni firmware'lerin çoğunun üzerine kurulduğu platform ve kart desteği.
 - [Felucca](https://github.com/hugelton/Felucca) ([SMK dalı](https://github.com/genkigenki/Felucca/tree/smk37))
@@ -132,6 +135,13 @@ hiçbir yerde yok.
   portların çoğunun geldiği iki aile.
 - [SMK37 OPEN kaynak ve SDK](https://github.com/m-vave/smk37_open): M-VAVE'in kendi geliştirme kiti.
 - [The Firmware Hub araçları](https://thefirmwarehub.com/tools/) ve [başvuru kuralları](https://thefirmwarehub.com/submit/).
+
+## MIDI kontrolcü olarak
+
+- [smk37-midi-map](https://github.com/anilalperoner/smk37-midi-map): stok firmware'de her kontrolün ne gönderdiği,
+  ölçülmüş; kendi ayarın için bir kayıt aracıyla.
+- [fl-studio-smk37](https://github.com/anilalperoner/fl-studio-smk37): o haritadan yapılmış bir FL Studio kontrolcü
+  script'i.
 
 ## Belgeler ve tersine mühendislik
 

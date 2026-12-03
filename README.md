@@ -22,6 +22,7 @@ pairing exist nowhere else.
 - [Installing and switching](#installing-and-switching)
 - [Backup and recovery](#backup-and-recovery)
 - [Building your own](#building-your-own)
+- [As a MIDI controller](#as-a-midi-controller)
 - [Documents and reverse engineering](#documents-and-reverse-engineering)
 - [Community](#community)
 
@@ -125,6 +126,8 @@ pairing exist nowhere else.
 - [smk37-porting-guide](https://github.com/anilalperoner/smk37-porting-guide): porting an fm1-base app, step by step
   (EN / TR).
 - [hello-smk37](https://github.com/anilalperoner/hello-smk37): a starter app on fm1-base that reads every control.
+- [smk37-dsp-lab](https://github.com/anilalperoner/smk37-dsp-lab): try a sound on the computer first: YANKI's engine
+  played from a text score to WAV.
 - [fm1-base](https://github.com/charlesvestal/fm1-base) and [felucca-bsp](https://github.com/hugelton/felucca-bsp):
   the platform and the board support most new firmwares are built on.
 - [Felucca](https://github.com/hugelton/Felucca) ([SMK branch](https://github.com/genkigenki/Felucca/tree/smk37))
@@ -132,6 +135,13 @@ pairing exist nowhere else.
   the two families most ports come from.
 - [SMK37 OPEN source and SDK](https://github.com/m-vave/smk37_open): M-VAVE's own development kit.
 - [The Firmware Hub tools](https://thefirmwarehub.com/tools/) and [submission rules](https://thefirmwarehub.com/submit/).
+
+## As a MIDI controller
+
+- [smk37-midi-map](https://github.com/anilalperoner/smk37-midi-map): what each control sends on the stock firmware,
+  measured, with a capture tool for your own setup.
+- [fl-studio-smk37](https://github.com/anilalperoner/fl-studio-smk37): an FL Studio controller script built from that
+  map.
 
 ## Documents and reverse engineering
 
